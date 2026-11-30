@@ -16,16 +16,16 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "skybridge": ">=0.36.4",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@skybridge/devtools": ">=0.35.14 <1.0.0",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
-    "alpic": "^1.188.1",
+    "alpic": "^1.188.5",
     "tsx": "^4.23.15",
     "typescript": "^6.0.2"
   },
