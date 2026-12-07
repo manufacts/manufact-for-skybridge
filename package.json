@@ -16,7 +16,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "skybridge": ">=0.36.4",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -24,8 +24,8 @@
     "@types/node": "^24.19.4",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "alpic": "^1.188.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "alpic": "^1.189.3",
     "tsx": "^4.23.15",
     "typescript": "^6.0.2"
   },
